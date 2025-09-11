@@ -1,4 +1,5 @@
 🚀 Intelligent Document Q&A Automation with N8n, Pinecone, and OpenAI
+
 🌟 Project Overview
 
 Welcome to the future of automated knowledge retrieval! This cutting-edge project leverages N8n’s powerful workflow automation, Pinecone Vector Store, and OpenAI’s GPT models to transform any document repository into an intelligent, queryable knowledge base.
